@@ -23,7 +23,7 @@
 <div class="flex flex-col items-center gap-4 p-4">
   <div class="text-sm font-medium mb-2">Share this workspace</div>
   <input class="w-full rounded border px-2 py-1 text-xs" readonly bind:value={shareUrl} />
-  <button class="rounded bg-primary-600 px-3 py-1 text-xs text-white hover:bg-primary-700" on:click={copyLink}>
+  <button class="rounded bg-primary px-3 py-1 text-xs text-primary-foreground hover:bg-primary/90" on:click={copyLink}>
     {showCopied ? 'Copied!' : 'Copy Link'}
   </button>
   {#if qrCodeDataUrl}

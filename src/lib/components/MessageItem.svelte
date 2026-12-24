@@ -274,7 +274,7 @@ const editKeymapExtension = Extension.create({
           <p class="italic text-gray-500 dark:text-gray-400">This message was deleted</p>
           {#if isCurrentUser}
             <button 
-              class="ml-2 inline-flex items-center gap-1.5 rounded-sm px-2 py-1 text-xs text-blue-600 hover:bg-blue-50 focus:outline-hidden focus:ring-2 focus:ring-blue-500 focus:ring-offset-1 dark:text-blue-400 dark:hover:bg-blue-900/20 dark:focus:ring-offset-dark-300"
+              class="ml-2 inline-flex items-center gap-1.5 rounded-sm px-2 py-1 text-xs text-primary-600 hover:bg-gray-100 focus:outline-hidden focus:ring-2 focus:ring-primary-500 focus:ring-offset-1 dark:text-primary-400 dark:hover:bg-dark-400/50 dark:focus:ring-offset-dark-300"
               on:click={undeleteMessage}
               aria-label="Undelete message"
               title="Undelete message"
@@ -300,7 +300,7 @@ const editKeymapExtension = Extension.create({
           />
           <div class="flex items-center gap-2 text-sm">
             <button 
-              class="inline-flex items-center gap-1 rounded-md bg-primary-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-primary-700 focus:outline-hidden focus:ring-2 focus:ring-primary-500 focus:ring-offset-2 dark:bg-primary-600 dark:hover:bg-primary-700"
+              class="inline-flex items-center gap-1 rounded-md bg-primary px-3 py-1.5 text-sm font-medium text-primary-foreground hover:bg-primary/90 focus:outline-hidden focus:ring-2 focus:ring-primary-500 focus:ring-offset-2"
               on:click={saveEdit}
             >
               <Check size={16} class="mr-1" />
@@ -372,7 +372,7 @@ const editKeymapExtension = Extension.create({
         <div class="mt-2 flex flex-wrap gap-1" transition:slide|local>
           {#each reactions as reaction}
             <button
-              class="inline-flex items-center rounded-full border px-2 py-0.5 text-xs transition-colors {reaction.hasReacted ? 'border-primary-500 bg-primary-50 text-primary-700 dark:border-primary-700 dark:bg-dark-300 dark:text-primary-400' : 'border-gray-300 bg-gray-50 text-gray-700 hover:bg-gray-100 dark:border-dark-400 dark:bg-dark-300 dark:text-gray-300 dark:hover:bg-dark-400'}"
+              class="inline-flex items-center rounded-full border px-2 py-0.5 text-xs transition-colors {reaction.hasReacted ? 'border-primary-600 bg-primary-100 text-primary-800 dark:border-primary-400 dark:bg-dark-400 dark:text-primary-100' : 'border-gray-300 bg-gray-50 text-gray-700 hover:bg-gray-100 dark:border-dark-400 dark:bg-dark-300 dark:text-gray-300 dark:hover:bg-dark-400'}"
               on:click={() => toggleReaction(reaction.emoji)}
             >
               <span>{reaction.emoji}</span>

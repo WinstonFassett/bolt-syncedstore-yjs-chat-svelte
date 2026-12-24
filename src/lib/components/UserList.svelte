@@ -22,13 +22,13 @@
     </h2>
     <div class="flex items-center gap-1 rounded-sm bg-gray-100 text-xs dark:bg-dark-300">
       <button 
-        class="px-2 py-1 rounded-l {showOnlineOnly ? 'bg-primary-600 text-white' : 'text-gray-600 dark:text-gray-300'}"
+        class="px-2 py-1 rounded-l {showOnlineOnly ? 'bg-primary text-primary-foreground' : 'text-gray-600 dark:text-gray-300'}"
         on:click={() => showOnlineOnly = true}
       >
         Online
       </button>
       <button 
-        class="px-2 py-1 rounded-r {!showOnlineOnly ? 'bg-primary-600 text-white' : 'text-gray-600 dark:text-gray-300'}"
+        class="px-2 py-1 rounded-r {!showOnlineOnly ? 'bg-primary text-primary-foreground' : 'text-gray-600 dark:text-gray-300'}"
         on:click={() => showOnlineOnly = false}
       >
         All

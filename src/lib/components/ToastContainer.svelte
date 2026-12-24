@@ -36,7 +36,7 @@
         {/if}
       </div>
       
-      <div class="toast-content prose prose-sm dark:prose-invert max-w-none">
+      <div class="toast-content prose prose-neutral prose-sm dark:prose-invert max-w-none">
         {@html toast.message}
       </div>
       
@@ -76,7 +76,7 @@
   
   /* Test button */
   .test-button {
-    background-color: #3B82F6;
+    background-color: #404040;
     color: white;
     padding: 0.5rem 1rem;
     border-radius: 0.25rem;
@@ -100,7 +100,7 @@
   }
   
   .toast-info {
-    border-left: 4px solid #3B82F6;
+    border-left: 4px solid #737373;
   }
   
   .toast-success {
@@ -123,7 +123,7 @@
     color: #6B7280;
   }
   
-  .toast-info .toast-icon { color: #3B82F6; }
+  .toast-info .toast-icon { color: #737373; }
   .toast-success .toast-icon { color: #10B981; }
   .toast-warning .toast-icon { color: #F59E0B; }
   .toast-error .toast-icon { color: #EF4444; }
@@ -152,12 +152,12 @@
   
   /* Dark mode */
   :global(.dark) .toast {
-    background-color: #1F2937;
+    background-color: #262626;
     color: #F9FAFB;
   }
   
   :global(.dark) .toast-info {
-    border-left-color: #3B82F6;
+    border-left-color: #a3a3a3;
   }
   
   :global(.dark) .toast-success {
@@ -179,6 +179,6 @@
   }
   
   :global(.dark) .toast-close:hover {
-    background-color: #374151;
+    background-color: #404040;
   }
 </style>

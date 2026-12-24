@@ -57,7 +57,7 @@
     {:else if notification.type === NotificationType.USER_LEFT}
       <UserMinus size={16} class="text-red-500" />
     {:else if notification.type === NotificationType.CHANNEL_JOINED}
-      <LogIn size={16} class="text-blue-500" />
+      <LogIn size={16} class="text-gray-500 dark:text-gray-400" />
     {:else if notification.type === NotificationType.CHANNEL_LEFT}
       <LogOut size={16} class="text-orange-500" />
     {/if}
@@ -96,7 +96,7 @@
   }
   
   .notification-item.unread {
-    background-color: rgba(59, 130, 246, 0.05);
+    background-color: rgba(0, 0, 0, 0.04);
   }
   
   .icon {
@@ -133,7 +133,7 @@
   }
   
   :global(.dark) .notification-item.unread {
-    background-color: rgba(59, 130, 246, 0.1);
+    background-color: rgba(255, 255, 255, 0.06);
   }
   
   :global(.dark) .time {
