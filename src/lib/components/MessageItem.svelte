@@ -274,7 +274,7 @@ const editKeymapExtension = Extension.create({
           <p class="italic text-gray-500 dark:text-gray-400">This message was deleted</p>
           {#if isCurrentUser}
             <button 
-              class="ml-2 inline-flex items-center gap-1.5 rounded-sm px-2 py-1 text-xs text-primary-600 hover:bg-gray-100 focus:outline-hidden focus:ring-2 focus:ring-primary-500 focus:ring-offset-1 dark:text-primary-400 dark:hover:bg-dark-400/50 dark:focus:ring-offset-dark-300"
+              class="ml-2 inline-flex items-center gap-1.5 rounded-sm px-2 py-1 text-xs text-primary-600 hover:bg-primary-50 focus:outline-hidden focus:ring-2 focus:ring-primary-500 focus:ring-offset-1 dark:text-primary-400 dark:hover:bg-primary-500/15 dark:focus:ring-offset-dark-300"
               on:click={undeleteMessage}
               aria-label="Undelete message"
               title="Undelete message"
@@ -372,7 +372,7 @@ const editKeymapExtension = Extension.create({
         <div class="mt-2 flex flex-wrap gap-1" transition:slide|local>
           {#each reactions as reaction}
             <button
-              class="inline-flex items-center rounded-full border px-2 py-0.5 text-xs transition-colors {reaction.hasReacted ? 'border-primary-600 bg-primary-100 text-primary-800 dark:border-primary-400 dark:bg-dark-400 dark:text-primary-100' : 'border-gray-300 bg-gray-50 text-gray-700 hover:bg-gray-100 dark:border-dark-400 dark:bg-dark-300 dark:text-gray-300 dark:hover:bg-dark-400'}"
+              class="inline-flex items-center rounded-full border px-2 py-0.5 text-xs transition-colors {reaction.hasReacted ? 'border-primary-500 bg-primary-100 text-primary-800 dark:border-primary-500 dark:bg-primary-500/20 dark:text-primary-200' : 'border-gray-300 bg-gray-50 text-gray-700 hover:bg-gray-100 dark:border-dark-400 dark:bg-dark-300 dark:text-gray-300 dark:hover:bg-dark-400'}"
               on:click={() => toggleReaction(reaction.emoji)}
             >
               <span>{reaction.emoji}</span>
