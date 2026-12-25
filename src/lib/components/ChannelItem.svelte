@@ -86,7 +86,7 @@
     align-items: center;
     padding: 0.5rem 1rem;
     cursor: pointer;
-    color: #374151;
+    color: #343d51;
     font-size: 0.875rem;
     transition: background-color 0.2s;
     border-radius: 0.25rem;
@@ -94,12 +94,13 @@
   }
   
   .channel-item:hover {
-    background-color: rgba(0, 0, 0, 0.05);
+    background-color: rgba(40, 107, 195, 0.07);
   }
   
   .channel-item.active {
-    background-color: rgba(59, 130, 246, 0.1);
-    color: #3b82f6;
+    background-color: rgba(40, 107, 195, 0.14);
+    color: #1f58a3;
+    font-weight: 600;
   }
   
   .channel-item.member {
@@ -110,7 +111,7 @@
     opacity: 0;
     padding: 0.25rem;
     border-radius: 0.25rem;
-    color: #6b7280;
+    color: #606c85;
     transition: all 0.2s;
   }
   
@@ -120,23 +121,23 @@
   
   .membership-toggle:hover {
     opacity: 1 !important;
-    background-color: rgba(0, 0, 0, 0.05);
+    background-color: rgba(40, 107, 195, 0.1);
   }
   
   :global(.dark) .channel-item {
-    color: #e5e7eb;
+    color: #bcc6dc;
   }
   
   :global(.dark) .channel-item:hover {
-    background-color: rgba(255, 255, 255, 0.05);
+    background-color: rgba(94, 158, 243, 0.08);
   }
   
   :global(.dark) .channel-item.active {
-    background-color: rgba(59, 130, 246, 0.2);
-    color: #60a5fa;
+    background-color: rgba(58, 131, 228, 0.24);
+    color: #ddebfe;
   }
   
   :global(.dark) .membership-toggle:hover {
-    background-color: rgba(255, 255, 255, 0.1);
+    background-color: rgba(94, 158, 243, 0.16);
   }
 </style>

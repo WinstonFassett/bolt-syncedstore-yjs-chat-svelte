@@ -131,7 +131,7 @@
               on:click={item.action}
               on:mouseover={() => selectedIndex = index}
             >
-              <svelte:component this={item.icon} class="w-5 h-5 mr-3 {item.type === 'channel' ? 'text-blue-500' : 'text-gray-500 dark:text-gray-400'}" />
+              <svelte:component this={item.icon} class="w-5 h-5 mr-3 {item.type === 'channel' ? 'text-primary-600 dark:text-primary-400' : 'text-gray-500 dark:text-gray-400'}" />
               <span>{item.name}</span>
             </button>
           {/each}
