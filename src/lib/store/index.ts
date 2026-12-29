@@ -74,24 +74,29 @@ currentChannelIdStore.subscribe(id => {
 });
 export const currentThreadIdStore = writable<string | null>(null);
 export const isThreadPanelOpen = writable<boolean>(false);
-export const isDarkMode = writable<boolean>(true);
-isDarkMode.subscribe(value => {
-  if (typeof document !== 'undefined') {
-    const html = document.documentElement
-    if (value) {
-      html.classList.add('dark')
-    } else {
-      html.classList.remove('dark')
-    }
-    localStorage.setItem('darkMode', value.toString())
+// Theme: a saved choice ('true' | 'false' under 'darkMode') wins; with no saved
+// choice, follow the system setting. The choice is only written when the user
+// changes the theme, so the default or system value is never saved as a choice.
+function getInitialDarkMode(): boolean {
+  if (typeof localStorage === 'undefined') return true
+  const saved = localStorage.getItem('darkMode')
+  if (saved !== null) return saved === 'true'
+  if (typeof window !== 'undefined' && window.matchMedia) {
+    return window.matchMedia('(prefers-color-scheme: dark)').matches
   }
-});
-if (typeof localStorage !== 'undefined') {
-  const savedTheme = localStorage.getItem('darkMode')
-  if (savedTheme !== null) {
-    isDarkMode.set(savedTheme === 'true')
-  }
+  return true
 }
+export const isDarkMode = writable<boolean>(getInitialDarkMode());
+let isInitialThemeApply = true;
+isDarkMode.subscribe(value => {
+  if (typeof document === 'undefined') return
+  document.documentElement.classList.toggle('dark', value)
+  if (isInitialThemeApply) {
+    isInitialThemeApply = false
+    return
+  }
+  localStorage.setItem('darkMode', value.toString())
+});
 export const isStoreInitialized = derived(store, ($store: any) => Object.keys($store.channels).length > 0);
 export const currentChannel = derived([
   currentChannelIdStore, store
