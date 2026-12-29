@@ -100,19 +100,19 @@
   }
   
   .toast-info {
-    border-left: 4px solid #818da7;
+    border: 1px solid #818da7;
   }
   
   .toast-success {
-    border-left: 4px solid #10B981;
+    border: 1px solid #10B981;
   }
   
   .toast-warning {
-    border-left: 4px solid #F59E0B;
+    border: 1px solid #F59E0B;
   }
   
   .toast-error {
-    border-left: 4px solid #EF4444;
+    border: 1px solid #EF4444;
   }
   
   .toast-icon {
@@ -157,24 +157,24 @@
   }
   
   :global(.dark) .toast-info {
-    border-left-color: #7080a4;
+    border-color: #7080a4;
   }
   
   :global(.dark) .toast-success {
     background-color: #064E3B;
-    border-left-color: #10B981;
+    border-color: #10B981;
     color: #D1FAE5;
   }
   
   :global(.dark) .toast-warning {
     background-color: #78350F;
-    border-left-color: #F59E0B;
+    border-color: #F59E0B;
     color: #FEF3C7;
   }
   
   :global(.dark) .toast-error {
     background-color: #7F1D1D;
-    border-left-color: #EF4444;
+    border-color: #EF4444;
     color: #FEE2E2;
   }
   
